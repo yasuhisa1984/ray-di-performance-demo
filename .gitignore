@@ -1,0 +1,21 @@
+# Composer
+/vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Performance data
+performance_data.json
+
+# Temporary files
+*.tmp
+*.cache

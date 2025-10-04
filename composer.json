@@ -1,0 +1,17 @@
+{
+    "name": "yasuhisa/ray-di-performance-demo",
+    "description": "Ray.Di performance measurement demo with interceptors",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "ray/di": "^2.16"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
